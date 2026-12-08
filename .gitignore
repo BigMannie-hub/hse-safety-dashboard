@@ -1,0 +1,12 @@
+# Excel / Office temporary lock files
+~$*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Windows
+Thumbs.db
+desktop.ini
