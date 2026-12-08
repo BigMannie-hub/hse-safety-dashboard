@@ -116,7 +116,7 @@ The internship proposal set out three phases:
 
 ## Tools
 
-Power BI Desktop (Power Query, DAX), Excel, Python (openpyxl), Git and GitHub.
+Power BI Desktop (Power Query, DAX), Excel, Python (openpyxl), Git and GitHub, Claude (debugging and dummy data generation)
 
 ## Author
 
